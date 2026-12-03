@@ -1,6 +1,13 @@
-# bhs
+# BHS — Game Dataset and Solution
 
-***
-В файле full_games_dataset.csv представлен мой собранный датасет
-***
-В файле bhs.ipynb представлено решение и подробно прокомментировано по шагам заданя
+A collected games dataset (`full_games_dataset.csv`) and a step-by-step notebook solution for the BHS task.
+
+**Stack:** Python, Jupyter
+
+## Notes
+
+- Dataset and notebook are committed in the repository.
+
+## Кратко по-русски
+
+Собранный датасет игр и пошаговое решение задания BHS в ноутбуке.
